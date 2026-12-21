@@ -22,12 +22,13 @@ platform plumbing that puts them in production: gateways, auth, usage metering a
 
 | Project | What it is | Stack |
 |---|---|---|
+| [stock-research-agent](https://github.com/delyrafael/stock-research-agent) | Multi-agent stock and crypto research: a supervisor and four parallel specialists on the Claude Agent SDK via OpenRouter, numbers computed in code, validated tool submissions, compliance filter; about 25 s and USD 0.02-0.05 per report | Claude Agent SDK, OpenRouter, Pydantic |
+| [pr-review-agent](https://github.com/delyrafael/pr-review-agent) | LangGraph agent that reviews GitHub pull requests: parallel correctness, security and maintainability reviewers, a grounding step, a skeptical second pass and human approval before posting | LangGraph, Python |
+| [idx-mcp](https://github.com/delyrafael/idx-mcp) | MCP server for Indonesia Stock Exchange data: quotes, history, technical indicators, fundamentals, IHSG and LQ45 as seven read-only tools | Python, MCP, httpx |
 | [v-rea](https://github.com/delyrafael/v-rea) | Reverse-engineers a video's editing style into a style guide, timestamped breakdown and editing blueprint (Claude Code skill) | Python, ffmpeg, LLM |
 | [supplier-risk-assessment](https://github.com/delyrafael/supplier-risk-assessment) | NLP risk scoring of suppliers from global news | Python, Transformers, Streamlit |
 | [semiconductor-forecasting](https://github.com/delyrafael/semiconductor-forecasting) | Multivariate demand and price forecasting for GPU, RAM and SSD | XGBoost, Prophet, MLflow, Streamlit |
 | [extract-all-file](https://github.com/delyrafael/extract-all-file) | Metadata extraction from images, video, audio and documents: faces, scenes, speech-to-text, moderation, summaries | Python, Gradio, multimodal models |
-| [pr-review-agent](https://github.com/delyrafael/pr-review-agent) | LangGraph agent that reviews GitHub pull requests: parallel correctness, security and maintainability reviewers, a grounding step, a skeptical second pass and human approval before posting | LangGraph, Python |
-| [stock-research-agent](https://github.com/delyrafael/stock-research-agent) | Multi-agent stock and crypto research on the Claude Agent SDK via OpenRouter: supervisor plus four parallel specialists (design done, verification spike in progress) | Claude Agent SDK, OpenRouter, Pydantic |
 
 ## Tools I use
 
