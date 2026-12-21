@@ -26,7 +26,8 @@ platform plumbing that puts them in production: gateways, auth, usage metering a
 | [supplier-risk-assessment](https://github.com/delyrafael/supplier-risk-assessment) | NLP risk scoring of suppliers from global news | Python, Transformers, Streamlit |
 | [semiconductor-forecasting](https://github.com/delyrafael/semiconductor-forecasting) | Multivariate demand and price forecasting for GPU, RAM and SSD | XGBoost, Prophet, MLflow, Streamlit |
 | [extract-all-file](https://github.com/delyrafael/extract-all-file) | Metadata extraction from images, video, audio and documents: faces, scenes, speech-to-text, moderation, summaries | Python, Gradio, multimodal models |
-| pr-review-agent *(private for now)* | LangGraph agent that reviews GitHub pull requests with parallel bug, security and maintainability reviewers | LangGraph, Python |
+| [pr-review-agent](https://github.com/delyrafael/pr-review-agent) | LangGraph agent that reviews GitHub pull requests: parallel correctness, security and maintainability reviewers, a grounding step, a skeptical second pass and human approval before posting | LangGraph, Python |
+| [stock-research-agent](https://github.com/delyrafael/stock-research-agent) | Multi-agent stock and crypto research on the Claude Agent SDK via OpenRouter: supervisor plus four parallel specialists (design done, verification spike in progress) | Claude Agent SDK, OpenRouter, Pydantic |
 
 ## Tools I use
 
