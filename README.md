@@ -7,7 +7,7 @@ platform plumbing that puts them in production: gateways, auth, usage metering a
 
 ## What I work on
 
-- **AI platform (work, closed source).** A platform of 43 AI modules behind a single API
+- **AI platform (work, closed source).** A platform of 50+ AI modules behind a single API
   gateway: LLM services, RAG question answering, object segmentation and background removal
   (SAM 3), media analysis, scheduling and dynamic pricing. I work across the stack: module
   design, Kong gateway and per-tenant API keys, usage metering, Docker deployment and QC.
