@@ -1,21 +1,38 @@
-# 💫 About Me:
-Aspiring Data Scientist<br>I am a passionate undergraduate Data Science student. I have a strong interest in learning and applying Machine Learning and Artificial Intelligence techniques to solve real-world problems, tackling real-world challenges with Python, R, and stats.  Building skills through academic foundations, personal projects, and a thirst for collaboration. ✨ Open to connect & explore data-driven possibilities!<br>
+# Dely Rafael Sefriansya
 
+**AI Engineer.** I build LLM agents, RAG systems and computer-vision pipelines, and the
+platform plumbing that puts them in production: gateways, auth, usage metering and deployment.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/delyrafael._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dely-rafael-sefriansya) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/dely-rafael-sefriansya)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=delyrafael&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=delyrafael&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=delyrafael&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+## What I work on
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+- **AI platform (work, closed source).** A platform of 43 AI modules behind a single API
+  gateway: LLM services, RAG question answering, object segmentation and background removal
+  (SAM 3), media analysis, scheduling and dynamic pricing. I work across the stack: module
+  design, Kong gateway and per-tenant API keys, usage metering, Docker deployment and QC.
+- **LLM agents.** Multi-step agents with LangGraph: parallel reviewers, a grounding step that
+  rejects claims the input does not support, and a human approval gate before any action.
+- **Computer vision.** Real-time people counting from CCTV for digital billboards: detection,
+  tracking, ReID-based de-duplication, attention and demographics.
+- **Developer tooling.** Claude Code skills and plugins that automate real workflows,
+  from feature specs to QC-verified code, and video-editing analysis.
 
----
-[![](https://visitcount.itsvg.in/api?id=delyrafael&icon=1&color=12)](https://visitcount.itsvg.in)
+## Selected projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What it is | Stack |
+|---|---|---|
+| [v-rea](https://github.com/delyrafael/v-rea) | Reverse-engineers a video's editing style into a style guide, timestamped breakdown and editing blueprint (Claude Code skill) | Python, ffmpeg, LLM |
+| [supplier-risk-assessment](https://github.com/delyrafael/supplier-risk-assessment) | NLP risk scoring of suppliers from global news | Python, Transformers, Streamlit |
+| [semiconductor-forecasting](https://github.com/delyrafael/semiconductor-forecasting) | Multivariate demand and price forecasting for GPU, RAM and SSD | XGBoost, Prophet, MLflow, Streamlit |
+| [extract-all-file](https://github.com/delyrafael/extract-all-file) | Metadata extraction from images, video, audio and documents: faces, scenes, speech-to-text, moderation, summaries | Python, Gradio, multimodal models |
+| pr-review-agent *(private for now)* | LangGraph agent that reviews GitHub pull requests with parallel bug, security and maintainability reviewers | LangGraph, Python |
+
+## Tools I use
+
+**AI / ML:** LangGraph, LLM APIs (OpenRouter, OpenAI, Anthropic), RAG, Hugging Face
+Transformers, SAM, YOLO, XGBoost, scikit-learn, MLflow
+
+**Backend and infra:** Python, FastAPI, PostgreSQL, Docker, Kong, MinIO, Nginx, Linux
+
+**Data and apps:** pandas, NumPy, Streamlit, Gradio
