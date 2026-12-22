@@ -3,7 +3,7 @@
 **AI Engineer.** I build LLM agents, RAG systems and computer-vision pipelines, and the
 platform plumbing that puts them in production: gateways, auth, usage metering and deployment.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/dely-rafael-sefriansya)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/delyrafael)
 
 ## What I work on
 
